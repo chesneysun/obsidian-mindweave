@@ -1,0 +1,80 @@
+name: "🐞 Bug 报告 / Bug report"
+description: "报告可复现的问题、崩溃、错误生成流程或文档不一致。Report a reproducible problem."
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量附上**最小复现**。⚠️ 不要上传真实 API Key、私人笔记或未授权教材；可用自己写的短文档或公开许可材料。
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: "发生了什么 / What happened?"
+      description: "简明描述问题；如果涉及模型输出，请附上不含敏感信息的片段。"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "复现步骤 / Steps to reproduce"
+      placeholder: |
+        1. 打开示例库 / 自己的 vault …
+        2. 点击右下角「知序 MindWeave」…
+        3. 选择文件（类型、页数）…
+        4. 看到…
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "期望结果 / Expected result"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "实际结果与错误提示 / Actual result and error notice"
+      description: "如方便，请说明控制台是否有报错；不要粘贴 API Key。"
+    validations:
+      required: true
+  - type: input
+    id: plugin-version
+    attributes:
+      label: "MindWeave 版本 / Version"
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "环境 / Environment"
+      placeholder: "Obsidian 1.16.2 · Windows 11 · 中文界面"
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: "模型服务 / Model service"
+      options:
+        - "DeepSeek（默认端点）"
+        - "其他 OpenAI 兼容云端服务"
+        - "本机兼容模型 / mock"
+        - "未配置模型（本地保存/导图问题）"
+        - "不确定 / Unsure"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "附加信息 / Extra context"
+      description: "是否可复现？是否与扫描 PDF、复杂表格、模型返回非 JSON 有关？可附脱敏日志、截图（注意遮住个人信息）。"
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "提交前确认 / Checklist"
+      options:
+        - label: "我已从提交内容中移除 API Key、私人文档、个人信息，并确认可公开分享我的示例内容。"
+          required: true
+        - label: "我搜索了现有 issue，没有找到相同问题（若仓库尚无 issue 功能可忽略）。"
+          required: false

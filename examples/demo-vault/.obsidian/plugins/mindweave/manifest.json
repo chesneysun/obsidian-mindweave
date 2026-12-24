@@ -1,0 +1,10 @@
+{
+  "id": "mindweave",
+  "name": "知序 MindWeave",
+  "version": "0.1.0",
+  "minAppVersion": "1.11.4",
+  "description": "Turn PDF and Word into source-grounded, foldable Markdown outlines and Living Mindmaps — built for structured memorization and review.",
+  "author": "chesneysun",
+  "authorUrl": "https://github.com/chesneysun",
+  "isDesktopOnly": true
+}

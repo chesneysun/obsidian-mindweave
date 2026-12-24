@@ -1,0 +1,44 @@
+{
+  "name": "obsidian-mindweave",
+  "version": "0.1.0",
+  "private": true,
+  "description": "知序 MindWeave — turn PDF and Word into source-grounded, foldable Markdown outlines and Living Mindmaps built for structured memorization and review.",
+  "license": "MIT",
+  "author": "chesneysun",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chesneysun/obsidian-mindweave.git"
+  },
+  "homepage": "https://github.com/chesneysun/obsidian-mindweave#readme",
+  "bugs": {
+    "url": "https://github.com/chesneysun/obsidian-mindweave/issues"
+  },
+  "packageManager": "pnpm@11.28.5",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "verify": "tsc --noEmit && vitest run && node scripts/build.mjs",
+    "demo:build": "tsx scripts/build-demo.ts",
+    "demo:setup": "node scripts/setup-demo.mjs",
+    "mock:server": "node scripts/mock-openai-server.mjs"
+  },
+  "dependencies": {
+    "mammoth": "1.13.1",
+    "node-html-parser": "9.0.23",
+    "pdfjs-dist": "6.5.438"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "esbuild": "0.28.2",
+    "obsidian": "1.16.0",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vitest": "3.2.4"
+  }
+}

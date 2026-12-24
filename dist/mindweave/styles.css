@@ -1,0 +1,115 @@
+/* 知序 MindWeave v0.1 */
+.mw-modal {
+  width: min(760px, 94vw);
+}
+
+.mw-modal h2 {
+  margin-bottom: 0.2em;
+}
+
+.mw-muted {
+  color: var(--text-muted);
+  font-size: 0.9em;
+  line-height: 1.5;
+}
+
+.mw-section {
+  margin: 1em 0;
+  padding: 0.9em 1em;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 10px;
+  background: var(--background-secondary);
+}
+
+.mw-privacy {
+  border-left: 3px solid var(--text-warning);
+}
+
+.mw-file-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  flex-wrap: wrap;
+}
+
+.mw-file-name {
+  font-weight: 600;
+}
+
+.mw-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55em;
+  margin: 0.6em 0;
+}
+
+.mw-consent input {
+  margin-top: 0.25em;
+}
+
+.mw-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.6em;
+  margin-top: 1em;
+}
+
+.mw-status {
+  white-space: pre-wrap;
+  font-family: var(--font-monospace);
+  font-size: 0.85em;
+  line-height: 1.55;
+}
+
+.mw-error {
+  color: var(--text-error);
+  white-space: pre-wrap;
+}
+
+.mw-success {
+  color: var(--text-success);
+}
+
+.mw-preview {
+  max-height: 240px;
+  overflow: auto;
+  white-space: pre-wrap;
+  font-size: 0.88em;
+  line-height: 1.5;
+  border-left: 2px solid var(--interactive-accent);
+  padding-left: 0.8em;
+}
+
+.mw-kv {
+  display: grid;
+  grid-template-columns: 8.5em 1fr;
+  gap: 0.25em 0.8em;
+  margin: 0.45em 0;
+}
+
+.mw-kv dt {
+  color: var(--text-muted);
+}
+
+.mw-kv dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.mw-badge {
+  display: inline-block;
+  padding: 0.1em 0.5em;
+  border-radius: 999px;
+  background: var(--background-modifier-hover);
+  font-size: 0.8em;
+  margin-left: 0.3em;
+}
+
+.mw-badge-warn {
+  color: var(--text-warning);
+}
+
+.mw-setting-warning {
+  color: var(--text-warning);
+  font-size: 0.85em;
+}

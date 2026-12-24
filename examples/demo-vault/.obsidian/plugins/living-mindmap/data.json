@@ -1,0 +1,10 @@
+{
+  "layout": "horizontal",
+  "direction": "right",
+  "nodeWidth": 300,
+  "horizontalGap": 90,
+  "verticalGap": 20,
+  "parentChildGap": 80,
+  "spacing": "branch",
+  "branchColors": true
+}

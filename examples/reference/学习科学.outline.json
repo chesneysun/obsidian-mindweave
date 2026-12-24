@@ -1,0 +1,291 @@
+{
+  "title": "学习科学：把努力用在记忆的关键处",
+  "nodes": [
+    {
+      "title": "一、为什么学完就忘",
+      "kind": "section",
+      "sourceRefs": ["d-b003"],
+      "children": [
+        {
+          "title": "记忆不是一次写入的录音，而会在提取和间隔中重新巩固",
+          "kind": "concept",
+          "sourceRefs": ["d-b004"],
+          "children": []
+        },
+        {
+          "title": "遗忘曲线：没有复习时，保持量先快后慢下降；间隔提取能延缓下降",
+          "kind": "concept",
+          "sourceRefs": ["d-b005"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "二、提取练习：先想，再看",
+      "kind": "section",
+      "sourceRefs": ["d-b006"],
+      "children": [
+        {
+          "title": "定义：不看材料主动找回答案，再与原文核对",
+          "kind": "term",
+          "sourceRefs": ["d-b007"],
+          "children": []
+        },
+        {
+          "title": "操作步骤",
+          "kind": "requirement",
+          "sourceRefs": ["d-b008", "d-b009", "d-b010"],
+          "children": [
+            {
+              "title": "合上材料，写下能想到的要点",
+              "kind": "requirement",
+              "sourceRefs": ["d-b008"],
+              "children": []
+            },
+            {
+              "title": "卡住时先标记，不要立刻翻答案",
+              "kind": "requirement",
+              "sourceRefs": ["d-b009"],
+              "children": []
+            },
+            {
+              "title": "看原文后，用另一种颜色补充遗漏",
+              "kind": "requirement",
+              "sourceRefs": ["d-b010"],
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "常见误区",
+          "kind": "exception",
+          "sourceRefs": ["d-b011", "d-b012", "d-b013"],
+          "children": [
+            {
+              "title": "把重读当成练习",
+              "kind": "note",
+              "sourceRefs": ["d-b011"],
+              "children": [
+                {
+                  "title": "熟悉感不等于独立回忆",
+                  "kind": "note",
+                  "sourceRefs": ["d-b011"],
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "一卡住就看答案",
+              "kind": "note",
+              "sourceRefs": ["d-b012"],
+              "children": [
+                {
+                  "title": "练到的是识别，不是提取",
+                  "kind": "note",
+                  "sourceRefs": ["d-b012"],
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "只抄原文，不用自己的话重组",
+              "kind": "note",
+              "sourceRefs": ["d-b013"],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "三、间隔复习：把复习摊开",
+      "kind": "section",
+      "sourceRefs": ["d-b014"],
+      "children": [
+        {
+          "title": "间隔效应：同样次数分散复习，通常比集中学习保留更久",
+          "kind": "rule",
+          "sourceRefs": ["d-b015"],
+          "children": []
+        },
+        {
+          "title": "一个起步安排：学习当天、第 2、4、7、14 天各做一次短提取",
+          "kind": "note",
+          "sourceRefs": ["d-b016"],
+          "children": []
+        },
+        {
+          "title": "调整原则",
+          "kind": "rule",
+          "sourceRefs": ["d-b017"],
+          "children": [
+            {
+              "title": "答得越吃力，下次间隔可更短",
+              "kind": "condition",
+              "sourceRefs": ["d-b017"],
+              "children": []
+            },
+            {
+              "title": "连续两次轻松答对，可把间隔拉长",
+              "kind": "condition",
+              "sourceRefs": ["d-b017"],
+              "children": []
+            },
+            {
+              "title": "不要等到完全忘记才复习；适度困难更有利于长期保持",
+              "kind": "rule",
+              "sourceRefs": ["d-b017"],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四、交错练习：不要整块刷同一种题",
+      "kind": "section",
+      "sourceRefs": ["d-b018"],
+      "children": [
+        {
+          "title": "定义：同一段练习中混合不同类型或主题",
+          "kind": "term",
+          "sourceRefs": ["d-b019"],
+          "children": []
+        },
+        {
+          "title": "作用：迫使大脑每次重新判断题类与方法",
+          "kind": "effect",
+          "sourceRefs": ["d-b020"],
+          "children": []
+        },
+        {
+          "title": "适用边界：先少量集中示范，基本会做后再逐步交错",
+          "kind": "condition",
+          "sourceRefs": ["d-b021"],
+          "children": []
+        },
+        {
+          "title": "注意：当下更吃力、短期正确率可能下降，但迁移表现往往更好",
+          "kind": "exception",
+          "sourceRefs": ["d-b022"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "五、反思与校准",
+      "kind": "section",
+      "sourceRefs": ["d-b023"],
+      "children": [
+        {
+          "title": "盲目自信：能看懂答案，就以为已经掌握",
+          "kind": "concept",
+          "sourceRefs": ["d-b024"],
+          "children": []
+        },
+        {
+          "title": "校准方法：先预测自测得分，再核对实际结果，记录差距",
+          "kind": "rule",
+          "sourceRefs": ["d-b025"],
+          "children": []
+        },
+        {
+          "title": "复习末三问：记住了什么、哪里模糊、下次先测什么",
+          "kind": "note",
+          "sourceRefs": ["d-b026"],
+          "children": []
+        },
+        {
+          "title": "荧光笔和划线只是标记，不是主要学习成果",
+          "kind": "exception",
+          "sourceRefs": ["d-b027"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "六、一周实践清单",
+      "kind": "section",
+      "sourceRefs": ["d-b028", "d-b029"],
+      "children": [
+        {
+          "title": "学习后立即：合上材料写 5 个要点",
+          "kind": "example",
+          "sourceRefs": ["d-b030"],
+          "children": []
+        },
+        {
+          "title": "第 2 天：不看答案做 3 道自测题",
+          "kind": "example",
+          "sourceRefs": ["d-b031"],
+          "children": []
+        },
+        {
+          "title": "第 4 天：重画本章结构图，再对照补漏",
+          "kind": "example",
+          "sourceRefs": ["d-b032"],
+          "children": []
+        },
+        {
+          "title": "第 7 天：交错做两种题型",
+          "kind": "example",
+          "sourceRefs": ["d-b033"],
+          "children": []
+        },
+        {
+          "title": "周末：记录错误原因，安排下周复习",
+          "kind": "example",
+          "sourceRefs": ["d-b034"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "七、术语速查",
+      "kind": "section",
+      "sourceRefs": ["d-b035", "d-b036"],
+      "children": [
+        {
+          "title": "提取练习：先主动回忆，再核对原文",
+          "kind": "term",
+          "sourceRefs": ["d-b037"],
+          "children": []
+        },
+        {
+          "title": "间隔效应：把复习分散到不同时间更持久",
+          "kind": "term",
+          "sourceRefs": ["d-b038"],
+          "children": []
+        },
+        {
+          "title": "交错练习：混合类型练习，练辨别与迁移",
+          "kind": "term",
+          "sourceRefs": ["d-b039"],
+          "children": []
+        },
+        {
+          "title": "盲目自信：熟悉感被误当成掌握",
+          "kind": "term",
+          "sourceRefs": ["d-b040"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "结束提醒：让记忆在需要时更容易被找到",
+      "kind": "note",
+      "sourceRefs": ["d-b041"],
+      "children": []
+    }
+  ],
+  "omitted": [
+    {
+      "sourceRefs": ["d-b001"],
+      "reason": "文档标题已作为思维导图根标题，不再重复成一个节点"
+    },
+    {
+      "sourceRefs": ["d-b002"],
+      "reason": "演示资料说明，属于文档元数据"
+    }
+  ]
+}
